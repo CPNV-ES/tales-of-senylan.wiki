@@ -29,4 +29,4 @@ sudo tar -C /usr/local/ -xf [emplacement du téléchargement du fichier susmenti
 ./bin/rider.sh
 ```
 
-Une fois *Rider* lancé pour la première fois, nous vous recommandons de créer une *Desktop Entry* pour lancer le programme de la même manière que les autres. Allez dans *Configure*, puis cliquer sur *Create Desktop Entry*. Vous pouvez fermer *Rider* et le relancer via votre lanceur d'applications habituel.
+Une fois *Rider* lancé pour la première fois, nous vous recommandons de créer une *Desktop Entry* pour lancer le programme de la même manière que les autres. Allez dans *Configure*, puis cliquez sur *Create Desktop Entry*. Vous pouvez fermer *Rider* et le relancer via votre lanceur d'applications habituel.
