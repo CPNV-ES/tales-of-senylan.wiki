@@ -2,16 +2,16 @@
 
 ## Classes
 
-* Dungeon
-* Room
-* Character
-  * Player
-  * Enemy
-* Chest
-* Inventory
-  * Item
-    * Sword
-    * Potion
+* [Dungeon](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#dungeon)
+* [Room](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#room)
+* [Character](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#character)
+  * [Player](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#player)
+  * [Enemy](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#enemy)
+* [Chest](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#chest)
+* [Inventory](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#inventory)
+  * [Item](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#item)
+    * [Sword](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#sword)
+    * [Potion](https://github.com/CPNV-ES/tales-of-senylan/wiki/Fonctions#potion)
 
 ## Dungeon
 
