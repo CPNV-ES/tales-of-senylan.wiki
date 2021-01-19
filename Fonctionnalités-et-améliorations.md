@@ -1,6 +1,7 @@
 # Fonctionnalités présentes
 
 * Changement de salle
+* Hitbox
 * Affichage des salles / sorties
 * Des ennemis qui se déplacent (trajectoire en forme de carré)
 * Mouvement du joueur
@@ -16,6 +17,7 @@
 * Implémentation des potions
 * Choix du personnage
 * Fin de la partie
+* Attaque des ennemis
 
 # Améliorations
 
