@@ -8,7 +8,7 @@
 * Vie / Mana
 * Coffres et objets
 * Inventaire (et affichage)
- 
+* Murs (non-traversables)
 
 # Fonctionnalités à ajouter
 
