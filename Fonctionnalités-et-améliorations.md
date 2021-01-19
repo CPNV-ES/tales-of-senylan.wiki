@@ -8,7 +8,7 @@
 * Vie / Mana
 * Coffres et objets
 * Inventaire (et affichage)
-* Murs (non-traversables)
+* Murs (intraversable)
 
 # Fonctionnalités à ajouter
 
@@ -23,3 +23,5 @@
 # Améliorations
 
 * Une (meilleure) IA pour les ennemis
+* Cohérence des sprites
+* Meilleure "hitbox" des coffres et à rendre intraversables
