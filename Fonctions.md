@@ -89,12 +89,12 @@ Réaction : Le joueur ouvre un coffre et se voit avoir des objets supplémentair
 
 ### override int GetHashCode()
 
-Description : Override de la méthode GetHashCode pour permettre de récupérer le Hashcode du nom de l'objet. Cela permet notamment d'ajouter l'objet dans l'inventaire avec le dictionnaire.  
+Description : Override de la méthode GetHashCode pour que les objets portant le même nom n'ajoutent pas un nouvel Item dans l'inventaire mais augmente la quantité (comme dans Minecraft).  
 Réaction : -
 
 ### override bool Equals(object? obj)
 
-Description : Override de la méthode Equals pour permettre l'ajout de l'objet via le nom de l'objet.  
+Description : Même raison que GetHashCode. Ces deux méthodes vont de pair pour le dictionaire.  
 Réaction : -
 
 ## Sword
