@@ -23,4 +23,3 @@
 # Améliorations
 
 * Une (meilleure) IA pour les ennemis
-* Gestion des points de vie / Mana
