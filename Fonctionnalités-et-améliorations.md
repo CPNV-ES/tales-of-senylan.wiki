@@ -18,9 +18,9 @@
 * Choix du personnage
 * Fin de la partie
 * Attaque des ennemis
+* Animations
 
 # Améliorations
 
 * Une (meilleure) IA pour les ennemis
 * Gestion des points de vie / Mana
-* Animations
