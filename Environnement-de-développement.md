@@ -34,15 +34,15 @@ Une fois *Rider* lancé pour la première fois, nous vous recommandons de créer
 
 # Windows
 
-Pour l'environnement de développement sur Windows, il vous faut vous procurer de [Visual Studio 2019](https://visualstudio.microsoft.com/fr/vs/) ou +. 
+Pour l'environnement de développement sur Windows, il vous faut [Visual Studio 2019](https://visualstudio.microsoft.com/fr/vs/). 
 
 Durant l'installation, il faudra installer :
 - .NET Core cross-platform development - For Desktop OpenGL and DirectX platforms
 - Mobile Development with .NET - For Android and iOS platforms
 - Universal Windows Platform development - For Windows 10 and Xbox UWP platforms
-- .Net Desktop Development - For Desktop OpenGL and DirectX platforms to target normal .NET Framework
+- .NET Desktop Development - For Desktop OpenGL and DirectX platforms to target normal .NET Framework
 
-Une fois l'installation faite, il faudra installer le MGCB Editor. Lancez un invité de commande et lancez les commandes suivantes :
+Une fois l'installation faite, il faudra installer le MGCB Editor. Lancez un invite de commandes et lancez les commandes suivantes :
 ```bash
 dotnet tool install --global dotnet-mgcb-editor
 mgcb-editor --register
